@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:19:33.005Z",
+  "generatedAt": "2026-12-05T08:11:49.675Z",
   "source": "抖音指数（原巨量算数）· 创作指南关键词榜 + 关键词分析关联分析",
   "poolDomains": 24,
   "poolWords": 119,
@@ -107,7 +107,7 @@
       "projects": [
         {
           "name": "mescon/Muximux",
-          "stars": 1240,
+          "stars": 1238,
           "description": "A self-hosted homelab dashboard with an optional built-in reverse proxy that makes stubborn apps work in iframes",
           "topics": [
             "caddy",
@@ -270,7 +270,7 @@
       "projects": [
         {
           "name": "DuarteSantos8/openGym",
-          "stars": 25408,
+          "stars": 25539,
           "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines,",
           "topics": [
             "apple-watch",
@@ -299,7 +299,7 @@
         },
         {
           "name": "hasaneyldrm/exercises-dataset",
-          "stars": 24305,
+          "stars": 24330,
           "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step ins",
           "topics": [
             "dataset",
@@ -318,7 +318,7 @@
         },
         {
           "name": "Snouzy/workout-cool",
-          "stars": 8727,
+          "stars": 8733,
           "description": "🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exerci",
           "topics": [
             "coach",
@@ -443,7 +443,7 @@
       "projects": [
         {
           "name": "pascalorg/editor",
-          "stars": 25975,
+          "stars": 26005,
           "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
           "topics": [
             "3d",
@@ -588,7 +588,7 @@
       "projects": [
         {
           "name": "liketrek/TREK",
-          "stars": 16114,
+          "stars": 16123,
           "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offli",
           "topics": [
             "budget-tracker",
@@ -616,7 +616,7 @@
         },
         {
           "name": "JourniOne-ai/JourniOne-Planning-Skills",
-          "stars": 1193,
+          "stars": 1197,
           "description": "JourniOne 旅行规划 Skill：从灵感与逐日路线，到带地图、可分享的 Travel Journal，按需衔接酒店与航班。",
           "topics": [
             "agent-skills",
@@ -631,7 +631,7 @@
         },
         {
           "name": "awangwang123/jianhao-travel-planner",
-          "stars": 459,
+          "stars": 461,
           "description": "出行路书工作流 skill：联网实查 + 多源交叉验证，产出可核验、能执行的旅行攻略。覆盖吃住行游拍避全维度，附美食情报卡、基准骨架与校验工具，支持一键部署在线版。",
           "topics": [
             "ai-agent",
@@ -780,7 +780,7 @@
       "projects": [
         {
           "name": "Jakeschincariol/replica-skill",
-          "stars": 11369,
+          "stars": 11574,
           "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users",
           "topics": [
             "agent",
@@ -798,7 +798,7 @@
         },
         {
           "name": "weijunext/indie-hacker-tools",
-          "stars": 7986,
+          "stars": 7985,
           "description": "收录独立开发者出海技术栈和工具",
           "topics": [],
           "language": "",
@@ -806,7 +806,7 @@
         },
         {
           "name": "mayeaux/nodetube",
-          "stars": 2378,
+          "stars": 2376,
           "description": "Open-source YouTube alternative that offers video, audio and image uploads, livestreaming and built-in monetization",
           "topics": [
             "alternative",
@@ -1398,7 +1398,7 @@
       "projects": [
         {
           "name": "reactive-resume/reactive-resume",
-          "stars": 46343,
+          "stars": 46384,
           "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source a",
           "topics": [
             "agent-skills",
@@ -1417,7 +1417,7 @@
         },
         {
           "name": "srbhr/Resume-Matcher",
-          "stars": 29513,
+          "stars": 29511,
           "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
           "topics": [
             "applicant-tracking-system",
@@ -1440,7 +1440,7 @@
         },
         {
           "name": "rendercv/rendercv",
-          "stars": 18065,
+          "stars": 18074,
           "description": "Resume builder for academics and engineers",
           "topics": [
             "ats-friendly",
@@ -1545,7 +1545,7 @@
       "projects": [
         {
           "name": "MODSetter/SurfSense",
-          "stars": 17325,
+          "stars": 17338,
           "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join o",
           "topics": [
             "air-gapped",
@@ -1574,7 +1574,7 @@
         },
         {
           "name": "ankidroid/Anki-Android",
-          "stars": 12380,
+          "stars": 12382,
           "description": "AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention.",
           "topics": [
             "android",
@@ -1591,7 +1591,7 @@
         },
         {
           "name": "mengxi-ream/read-frog",
-          "stars": 10621,
+          "stars": 10618,
           "description": "🐸 Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative | 🐸 陪读蛙 - 开源 AI 语言学习与闪",
           "topics": [
             "anki",
@@ -1700,7 +1700,7 @@
       "projects": [
         {
           "name": "reactive-resume/reactive-resume",
-          "stars": 46343,
+          "stars": 46384,
           "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source a",
           "topics": [
             "agent-skills",
@@ -1719,7 +1719,7 @@
         },
         {
           "name": "srbhr/Resume-Matcher",
-          "stars": 29513,
+          "stars": 29511,
           "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
           "topics": [
             "applicant-tracking-system",
@@ -1742,7 +1742,7 @@
         },
         {
           "name": "rendercv/rendercv",
-          "stars": 18065,
+          "stars": 18074,
           "description": "Resume builder for academics and engineers",
           "topics": [
             "ats-friendly",
@@ -1863,7 +1863,7 @@
         },
         {
           "name": "ministryofjustice/modernisation-platform",
-          "stars": 725,
+          "stars": 724,
           "description": "A place for the core work of the Modernisation Platform • This repository is defined and managed in Terraform",
           "topics": [
             "architecture-decisions",
@@ -2088,7 +2088,7 @@
       "projects": [
         {
           "name": "hasaneyldrm/exercises-dataset",
-          "stars": 24305,
+          "stars": 24330,
           "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step ins",
           "topics": [
             "dataset",
@@ -2107,7 +2107,7 @@
         },
         {
           "name": "Snouzy/workout-cool",
-          "stars": 8727,
+          "stars": 8733,
           "description": "🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exerci",
           "topics": [
             "coach",
@@ -2134,7 +2134,7 @@
         },
         {
           "name": "wger-project/wger",
-          "stars": 7355,
+          "stars": 7359,
           "description": "Self hosted FLOSS fitness/workout, nutrition and weight tracker",
           "topics": [
             "django",
@@ -2243,7 +2243,7 @@
       "projects": [
         {
           "name": "pascalorg/editor",
-          "stars": 25975,
+          "stars": 26005,
           "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
           "topics": [
             "3d",
@@ -2536,7 +2536,7 @@
       "projects": [
         {
           "name": "Jakeschincariol/replica-skill",
-          "stars": 11369,
+          "stars": 11574,
           "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users",
           "topics": [
             "agent",
@@ -2554,7 +2554,7 @@
         },
         {
           "name": "weijunext/indie-hacker-tools",
-          "stars": 7986,
+          "stars": 7985,
           "description": "收录独立开发者出海技术栈和工具",
           "topics": [],
           "language": "",
@@ -2562,7 +2562,7 @@
         },
         {
           "name": "mayeaux/nodetube",
-          "stars": 2378,
+          "stars": 2376,
           "description": "Open-source YouTube alternative that offers video, audio and image uploads, livestreaming and built-in monetization",
           "topics": [
             "alternative",
@@ -2790,7 +2790,7 @@
         },
         {
           "name": "erickdc7/coffee-shop-website-design",
-          "stars": 170,
+          "stars": 172,
           "description": "Coffee Shop Website",
           "topics": [
             "coffee-shop-website",
@@ -2870,7 +2870,7 @@
       "projects": [
         {
           "name": "MODSetter/SurfSense",
-          "stars": 17325,
+          "stars": 17338,
           "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join o",
           "topics": [
             "air-gapped",
@@ -2899,7 +2899,7 @@
         },
         {
           "name": "ankidroid/Anki-Android",
-          "stars": 12380,
+          "stars": 12382,
           "description": "AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention.",
           "topics": [
             "android",
@@ -2916,7 +2916,7 @@
         },
         {
           "name": "mengxi-ream/read-frog",
-          "stars": 10621,
+          "stars": 10618,
           "description": "🐸 Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative | 🐸 陪读蛙 - 开源 AI 语言学习与闪",
           "topics": [
             "anki",
@@ -3010,7 +3010,7 @@
       "projects": [
         {
           "name": "DuarteSantos8/openGym",
-          "stars": 25408,
+          "stars": 25539,
           "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines,",
           "topics": [
             "apple-watch",
@@ -3039,7 +3039,7 @@
         },
         {
           "name": "hasaneyldrm/exercises-dataset",
-          "stars": 24305,
+          "stars": 24330,
           "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step ins",
           "topics": [
             "dataset",
@@ -3058,7 +3058,7 @@
         },
         {
           "name": "Snouzy/workout-cool",
-          "stars": 8727,
+          "stars": 8733,
           "description": "🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exerci",
           "topics": [
             "coach",
@@ -3397,7 +3397,7 @@
       "projects": [
         {
           "name": "hasaneyldrm/exercises-dataset",
-          "stars": 24305,
+          "stars": 24330,
           "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step ins",
           "topics": [
             "dataset",
@@ -3416,7 +3416,7 @@
         },
         {
           "name": "Snouzy/workout-cool",
-          "stars": 8727,
+          "stars": 8733,
           "description": "🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exerci",
           "topics": [
             "coach",
@@ -3443,7 +3443,7 @@
         },
         {
           "name": "wger-project/wger",
-          "stars": 7355,
+          "stars": 7359,
           "description": "Self hosted FLOSS fitness/workout, nutrition and weight tracker",
           "topics": [
             "django",
@@ -3640,7 +3640,7 @@
       "projects": [
         {
           "name": "liketrek/TREK",
-          "stars": 16114,
+          "stars": 16123,
           "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offli",
           "topics": [
             "budget-tracker",
@@ -3668,7 +3668,7 @@
         },
         {
           "name": "JourniOne-ai/JourniOne-Planning-Skills",
-          "stars": 1193,
+          "stars": 1197,
           "description": "JourniOne 旅行规划 Skill：从灵感与逐日路线，到带地图、可分享的 Travel Journal，按需衔接酒店与航班。",
           "topics": [
             "agent-skills",
@@ -3683,7 +3683,7 @@
         },
         {
           "name": "awangwang123/jianhao-travel-planner",
-          "stars": 459,
+          "stars": 461,
           "description": "出行路书工作流 skill：联网实查 + 多源交叉验证，产出可核验、能执行的旅行攻略。覆盖吃住行游拍避全维度，附美食情报卡、基准骨架与校验工具，支持一键部署在线版。",
           "topics": [
             "ai-agent",
@@ -3806,7 +3806,7 @@
         },
         {
           "name": "NathanP278/openCalory",
-          "stars": 271,
+          "stars": 274,
           "description": "Free, self-hostable, offline-first calorie & macro tracker PWA with adaptive TDEE, SQLite/Turso sync, and BYOK AI meal s",
           "topics": [
             "calorie-tracker",
@@ -3880,7 +3880,7 @@
       "projects": [
         {
           "name": "jangviktor-web/nihaixia",
-          "stars": 4408,
+          "stars": 4420,
           "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公",
           "topics": [
             "acupuncture",
@@ -3921,7 +3921,7 @@
         },
         {
           "name": "jangviktor-web/nihaixia-app",
-          "stars": 318,
+          "stars": 323,
           "description": "倪海厦汉唐中医 AI 辅助诊断安卓客户端 · AI 讲义问答·六经辨证智能问诊、伤寒论 394 条、金匮 433 篇、322 首经方、465 味本草、408 穴位、1257 例倪师医案、本草讲稿 335 篇、针灸讲稿 72 篇｜可选「问倪师",
           "topics": [
             "ai",
@@ -4000,7 +4000,7 @@
       "projects": [
         {
           "name": "dentalpin/dentalpin",
-          "stars": 140,
+          "stars": 143,
           "description": "The open source agentic dental software. Built for AI.",
           "topics": [
             "agentic-ai",
@@ -4042,7 +4042,7 @@
         },
         {
           "name": "Yoosseph/dental-scope",
-          "stars": 128,
+          "stars": 129,
           "description": "Explore teeth, jaws, nerves, tissues, root canals, cross-sections and layered dental structures in 3D.",
           "topics": [
             "dental",
@@ -4389,7 +4389,7 @@
         },
         {
           "name": "ministryofjustice/modernisation-platform",
-          "stars": 725,
+          "stars": 724,
           "description": "A place for the core work of the Modernisation Platform • This repository is defined and managed in Terraform",
           "topics": [
             "architecture-decisions",
