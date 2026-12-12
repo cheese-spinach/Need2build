@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:31:45.581Z",
+  "generatedAt": "2026-12-12T14:59:43.176Z",
   "source": "抖音指数（原巨量算数）· 创作指南关键词榜 + 关键词分析关联分析",
   "poolDomains": 24,
   "poolWords": 119,
@@ -270,7 +270,7 @@
       "projects": [
         {
           "name": "DuarteSantos8/openGym",
-          "stars": 26293,
+          "stars": 26398,
           "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines,",
           "topics": [
             "apple-watch",
@@ -299,7 +299,7 @@
         },
         {
           "name": "hasaneyldrm/exercises-dataset",
-          "stars": 24439,
+          "stars": 24453,
           "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step ins",
           "topics": [
             "dataset",
@@ -318,7 +318,7 @@
         },
         {
           "name": "Snouzy/workout-cool",
-          "stars": 8750,
+          "stars": 8749,
           "description": "🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exerci",
           "topics": [
             "coach",
@@ -443,7 +443,7 @@
       "projects": [
         {
           "name": "pascalorg/editor",
-          "stars": 26156,
+          "stars": 26175,
           "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
           "topics": [
             "3d",
@@ -484,7 +484,7 @@
         },
         {
           "name": "clvrai/furniture",
-          "stars": 578,
+          "stars": 579,
           "description": "IKEA Furniture Assembly Environment for Long-Horizon Complex Manipulation Tasks",
           "topics": [
             "furniture-assembly",
@@ -588,7 +588,7 @@
       "projects": [
         {
           "name": "liketrek/TREK",
-          "stars": 16260,
+          "stars": 16274,
           "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offli",
           "topics": [
             "budget-tracker",
@@ -631,7 +631,7 @@
         },
         {
           "name": "awangwang123/jianhao-travel-planner",
-          "stars": 467,
+          "stars": 466,
           "description": "出行路书工作流 skill：联网实查 + 多源交叉验证，产出可核验、能执行的旅行攻略。覆盖吃住行游拍避全维度，附美食情报卡、基准骨架与校验工具，支持一键部署在线版。",
           "topics": [
             "ai-agent",
@@ -780,7 +780,7 @@
       "projects": [
         {
           "name": "Jakeschincariol/replica-skill",
-          "stars": 12019,
+          "stars": 12083,
           "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users",
           "topics": [
             "agent",
@@ -1382,7 +1382,7 @@
       "projects": [
         {
           "name": "reactive-resume/reactive-resume",
-          "stars": 46552,
+          "stars": 46572,
           "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source a",
           "topics": [
             "agent-skills",
@@ -1401,7 +1401,7 @@
         },
         {
           "name": "srbhr/Resume-Matcher",
-          "stars": 29572,
+          "stars": 29582,
           "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
           "topics": [
             "applicant-tracking-system",
@@ -1424,7 +1424,7 @@
         },
         {
           "name": "rendercv/rendercv",
-          "stars": 18114,
+          "stars": 18124,
           "description": "Resume builder for academics and engineers",
           "topics": [
             "ats-friendly",
@@ -1529,7 +1529,7 @@
       "projects": [
         {
           "name": "MODSetter/SurfSense",
-          "stars": 17471,
+          "stars": 17481,
           "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join o",
           "topics": [
             "air-gapped",
@@ -1558,7 +1558,7 @@
         },
         {
           "name": "ankidroid/Anki-Android",
-          "stars": 12445,
+          "stars": 12448,
           "description": "AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention.",
           "topics": [
             "android",
@@ -1575,7 +1575,7 @@
         },
         {
           "name": "mengxi-ream/read-frog",
-          "stars": 10693,
+          "stars": 10698,
           "description": "🐸 Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative | 🐸 陪读蛙 - 开源 AI 语言学习与闪",
           "topics": [
             "anki",
@@ -1684,7 +1684,7 @@
       "projects": [
         {
           "name": "reactive-resume/reactive-resume",
-          "stars": 46552,
+          "stars": 46572,
           "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source a",
           "topics": [
             "agent-skills",
@@ -1703,7 +1703,7 @@
         },
         {
           "name": "srbhr/Resume-Matcher",
-          "stars": 29572,
+          "stars": 29582,
           "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
           "topics": [
             "applicant-tracking-system",
@@ -1726,7 +1726,7 @@
         },
         {
           "name": "rendercv/rendercv",
-          "stars": 18114,
+          "stars": 18124,
           "description": "Resume builder for academics and engineers",
           "topics": [
             "ats-friendly",
@@ -1824,7 +1824,7 @@
       "projects": [
         {
           "name": "kuriv/civil-service-exam",
-          "stars": 1011,
+          "stars": 1012,
           "description": "公务员考试知识思维导图，我们岸上见！",
           "topics": [
             "civil-service",
@@ -1939,7 +1939,7 @@
       "projects": [
         {
           "name": "DanielJamesTronca/SleepChartKit",
-          "stars": 251,
+          "stars": 252,
           "description": "A production-ready, high-fidelity reproduction of Apple's detailed sleep analysis chart, built with pure SwiftUI.",
           "topics": [
             "apple-health",
@@ -2072,7 +2072,7 @@
       "projects": [
         {
           "name": "hasaneyldrm/exercises-dataset",
-          "stars": 24439,
+          "stars": 24453,
           "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step ins",
           "topics": [
             "dataset",
@@ -2091,7 +2091,7 @@
         },
         {
           "name": "Snouzy/workout-cool",
-          "stars": 8750,
+          "stars": 8749,
           "description": "🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exerci",
           "topics": [
             "coach",
@@ -2118,7 +2118,7 @@
         },
         {
           "name": "wger-project/wger",
-          "stars": 7390,
+          "stars": 7395,
           "description": "Self hosted FLOSS fitness/workout, nutrition and weight tracker",
           "topics": [
             "django",
@@ -2227,7 +2227,7 @@
       "projects": [
         {
           "name": "pascalorg/editor",
-          "stars": 26156,
+          "stars": 26175,
           "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
           "topics": [
             "3d",
@@ -2268,7 +2268,7 @@
         },
         {
           "name": "clvrai/furniture",
-          "stars": 578,
+          "stars": 579,
           "description": "IKEA Furniture Assembly Environment for Long-Horizon Complex Manipulation Tasks",
           "topics": [
             "furniture-assembly",
@@ -2416,7 +2416,7 @@
         },
         {
           "name": "evangauer/openvpm",
-          "stars": 71,
+          "stars": 72,
           "description": "Free, open-source, API-first veterinary practice management system (PIMS) — self-hostable, with a built-in AI agent and ",
           "topics": [
             "ai-agents",
@@ -2520,7 +2520,7 @@
       "projects": [
         {
           "name": "Jakeschincariol/replica-skill",
-          "stars": 12019,
+          "stars": 12083,
           "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users",
           "topics": [
             "agent",
@@ -2838,7 +2838,7 @@
       "projects": [
         {
           "name": "MODSetter/SurfSense",
-          "stars": 17471,
+          "stars": 17481,
           "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join o",
           "topics": [
             "air-gapped",
@@ -2867,7 +2867,7 @@
         },
         {
           "name": "ankidroid/Anki-Android",
-          "stars": 12445,
+          "stars": 12448,
           "description": "AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention.",
           "topics": [
             "android",
@@ -2884,7 +2884,7 @@
         },
         {
           "name": "mengxi-ream/read-frog",
-          "stars": 10693,
+          "stars": 10699,
           "description": "🐸 Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative | 🐸 陪读蛙 - 开源 AI 语言学习与闪",
           "topics": [
             "anki",
@@ -2978,7 +2978,7 @@
       "projects": [
         {
           "name": "DuarteSantos8/openGym",
-          "stars": 26293,
+          "stars": 26398,
           "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines,",
           "topics": [
             "apple-watch",
@@ -3007,7 +3007,7 @@
         },
         {
           "name": "hasaneyldrm/exercises-dataset",
-          "stars": 24439,
+          "stars": 24453,
           "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step ins",
           "topics": [
             "dataset",
@@ -3026,7 +3026,7 @@
         },
         {
           "name": "Snouzy/workout-cool",
-          "stars": 8750,
+          "stars": 8749,
           "description": "🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exerci",
           "topics": [
             "coach",
@@ -3110,7 +3110,7 @@
       "projects": [
         {
           "name": "tastyigniter/TastyIgniter",
-          "stars": 3903,
+          "stars": 3905,
           "description": ":fire: Powerful, yet easy to use, open-source online ordering, table reservation and management system for restaurants",
           "topics": [
             "food-ordering",
@@ -3366,7 +3366,7 @@
       "projects": [
         {
           "name": "hasaneyldrm/exercises-dataset",
-          "stars": 24439,
+          "stars": 24453,
           "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step ins",
           "topics": [
             "dataset",
@@ -3385,7 +3385,7 @@
         },
         {
           "name": "Snouzy/workout-cool",
-          "stars": 8750,
+          "stars": 8749,
           "description": "🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exerci",
           "topics": [
             "coach",
@@ -3412,7 +3412,7 @@
         },
         {
           "name": "wger-project/wger",
-          "stars": 7390,
+          "stars": 7395,
           "description": "Self hosted FLOSS fitness/workout, nutrition and weight tracker",
           "topics": [
             "django",
@@ -3486,7 +3486,7 @@
       "projects": [
         {
           "name": "DanielJamesTronca/SleepChartKit",
-          "stars": 251,
+          "stars": 252,
           "description": "A production-ready, high-fidelity reproduction of Apple's detailed sleep analysis chart, built with pure SwiftUI.",
           "topics": [
             "apple-health",
@@ -3609,7 +3609,7 @@
       "projects": [
         {
           "name": "liketrek/TREK",
-          "stars": 16260,
+          "stars": 16274,
           "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offli",
           "topics": [
             "budget-tracker",
@@ -3652,7 +3652,7 @@
         },
         {
           "name": "awangwang123/jianhao-travel-planner",
-          "stars": 467,
+          "stars": 466,
           "description": "出行路书工作流 skill：联网实查 + 多源交叉验证，产出可核验、能执行的旅行攻略。覆盖吃住行游拍避全维度，附美食情报卡、基准骨架与校验工具，支持一键部署在线版。",
           "topics": [
             "ai-agent",
@@ -3727,7 +3727,7 @@
       "projects": [
         {
           "name": "apoorvdarshan/fud-ai",
-          "stars": 593,
+          "stars": 594,
           "description": "Fud AI — free & open-source AI calorie & workout tracker for iOS and Android. Privacy-first, local-first, bring your own",
           "topics": [
             "ai",
@@ -3775,7 +3775,7 @@
         },
         {
           "name": "NathanP278/openCalory",
-          "stars": 290,
+          "stars": 291,
           "description": "Free, self-hostable, offline-first calorie & macro tracker PWA with adaptive TDEE, SQLite/Turso sync, and BYOK AI meal s",
           "topics": [
             "calorie-tracker",
@@ -3849,7 +3849,7 @@
       "projects": [
         {
           "name": "jangviktor-web/nihaixia",
-          "stars": 4511,
+          "stars": 4515,
           "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公",
           "topics": [
             "acupuncture",
@@ -4011,7 +4011,7 @@
         },
         {
           "name": "Yoosseph/dental-scope",
-          "stars": 129,
+          "stars": 128,
           "description": "Explore teeth, jaws, nerves, tissues, root canals, cross-sections and layered dental structures in 3D.",
           "topics": [
             "dental",
@@ -4336,7 +4336,7 @@
       "projects": [
         {
           "name": "kuriv/civil-service-exam",
-          "stars": 1011,
+          "stars": 1012,
           "description": "公务员考试知识思维导图，我们岸上见！",
           "topics": [
             "civil-service",
