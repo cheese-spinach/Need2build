@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:00:47.572Z",
+  "generatedAt": "2026-12-22T06:56:14.899Z",
   "source": "抖音指数（原巨量算数）· 创作指南关键词榜 + 关键词分析关联分析",
   "poolDomains": 24,
   "poolWords": 119,
@@ -107,7 +107,7 @@
       "projects": [
         {
           "name": "mescon/Muximux",
-          "stars": 1245,
+          "stars": 1243,
           "description": "A self-hosted homelab dashboard with an optional built-in reverse proxy that makes stubborn apps work in iframes",
           "topics": [
             "caddy",
@@ -270,7 +270,7 @@
       "projects": [
         {
           "name": "DuarteSantos8/openGym",
-          "stars": 27164,
+          "stars": 27257,
           "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines,",
           "topics": [
             "apple-watch",
@@ -299,7 +299,7 @@
         },
         {
           "name": "hasaneyldrm/exercises-dataset",
-          "stars": 24559,
+          "stars": 24572,
           "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step ins",
           "topics": [
             "dataset",
@@ -318,7 +318,7 @@
         },
         {
           "name": "Snouzy/workout-cool",
-          "stars": 8755,
+          "stars": 8757,
           "description": "🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exerci",
           "topics": [
             "coach",
@@ -443,7 +443,7 @@
       "projects": [
         {
           "name": "pascalorg/editor",
-          "stars": 26542,
+          "stars": 26648,
           "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
           "topics": [
             "3d",
@@ -588,7 +588,7 @@
       "projects": [
         {
           "name": "liketrek/TREK",
-          "stars": 16474,
+          "stars": 16502,
           "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offli",
           "topics": [
             "budget-tracker",
@@ -616,7 +616,7 @@
         },
         {
           "name": "JourniOne-ai/JourniOne-Planning-Skills",
-          "stars": 1214,
+          "stars": 1215,
           "description": "JourniOne 旅行规划 Skill：从灵感与逐日路线，到带地图、可分享的 Travel Journal，按需衔接酒店与航班。",
           "topics": [
             "agent-skills",
@@ -780,7 +780,7 @@
       "projects": [
         {
           "name": "Jakeschincariol/replica-skill",
-          "stars": 12677,
+          "stars": 12731,
           "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users",
           "topics": [
             "agent",
@@ -798,7 +798,7 @@
         },
         {
           "name": "weijunext/indie-hacker-tools",
-          "stars": 7995,
+          "stars": 7999,
           "description": "收录独立开发者出海技术栈和工具",
           "topics": [],
           "language": "",
@@ -806,7 +806,7 @@
         },
         {
           "name": "mayeaux/nodetube",
-          "stars": 2374,
+          "stars": 2373,
           "description": "Open-source YouTube alternative that offers video, audio and image uploads, livestreaming and built-in monetization",
           "topics": [
             "alternative",
@@ -940,7 +940,7 @@
       "projects": [
         {
           "name": "widle-ai/Grocery-App",
-          "stars": 1147,
+          "stars": 1146,
           "description": "Flutter Grocery Shopping App (Mobile App, Web App)",
           "topics": [
             "dart",
@@ -1087,7 +1087,7 @@
       "projects": [
         {
           "name": "Oak-and-Sprout/sprout-track",
-          "stars": 420,
+          "stars": 421,
           "description": "A tracker to track baby diapers, feedings, naps, pumping, and other activities.",
           "topics": [
             "activity",
@@ -1382,7 +1382,7 @@
       "projects": [
         {
           "name": "reactive-resume/reactive-resume",
-          "stars": 46754,
+          "stars": 46784,
           "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source a",
           "topics": [
             "agent-skills",
@@ -1401,7 +1401,7 @@
         },
         {
           "name": "srbhr/Resume-Matcher",
-          "stars": 29653,
+          "stars": 29677,
           "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
           "topics": [
             "applicant-tracking-system",
@@ -1424,7 +1424,7 @@
         },
         {
           "name": "rendercv/rendercv",
-          "stars": 18166,
+          "stars": 18169,
           "description": "Resume builder for academics and engineers",
           "topics": [
             "ats-friendly",
@@ -1529,7 +1529,7 @@
       "projects": [
         {
           "name": "MODSetter/SurfSense",
-          "stars": 17534,
+          "stars": 17543,
           "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join o",
           "topics": [
             "air-gapped",
@@ -1558,7 +1558,7 @@
         },
         {
           "name": "ankidroid/Anki-Android",
-          "stars": 12514,
+          "stars": 12523,
           "description": "AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention.",
           "topics": [
             "android",
@@ -1575,7 +1575,7 @@
         },
         {
           "name": "mengxi-ream/read-frog",
-          "stars": 10760,
+          "stars": 10770,
           "description": "🐸 Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative | 🐸 陪读蛙 - 开源 AI 语言学习与闪",
           "topics": [
             "anki",
@@ -1684,7 +1684,7 @@
       "projects": [
         {
           "name": "reactive-resume/reactive-resume",
-          "stars": 46754,
+          "stars": 46784,
           "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source a",
           "topics": [
             "agent-skills",
@@ -1703,7 +1703,7 @@
         },
         {
           "name": "srbhr/Resume-Matcher",
-          "stars": 29653,
+          "stars": 29677,
           "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
           "topics": [
             "applicant-tracking-system",
@@ -1726,7 +1726,7 @@
         },
         {
           "name": "rendercv/rendercv",
-          "stars": 18166,
+          "stars": 18169,
           "description": "Resume builder for academics and engineers",
           "topics": [
             "ats-friendly",
@@ -1958,6 +1958,25 @@
           "url": "https://github.com/DanielJamesTronca/SleepChartKit"
         },
         {
+          "name": "chiehmin/miband-pulse",
+          "stars": 170,
+          "description": "Open-source Mi Band HRV, Recovery, Strain & Sleep analytics — Android & iOS Mobile App",
+          "topics": [
+            "android",
+            "docker",
+            "hrv",
+            "ios",
+            "mi-band",
+            "pwa",
+            "recovery",
+            "self-hosted",
+            "sleep-tracking",
+            "xiaomi"
+          ],
+          "language": "TypeScript",
+          "url": "https://github.com/chiehmin/miband-pulse"
+        },
+        {
           "name": "satayutata/geniemax-core",
           "stars": 160,
           "description": "Free, open, MIT health-analytics engine — recovery, sleep, HRV, strain, calories — no subscription. Currently reads WHOO",
@@ -1975,25 +1994,6 @@
           ],
           "language": "Swift",
           "url": "https://github.com/satayutata/geniemax-core"
-        },
-        {
-          "name": "chiehmin/miband-pulse",
-          "stars": 155,
-          "description": "Open-source Mi Band HRV, Recovery, Strain & Sleep analytics — Android & iOS Mobile App",
-          "topics": [
-            "android",
-            "docker",
-            "hrv",
-            "ios",
-            "mi-band",
-            "pwa",
-            "recovery",
-            "self-hosted",
-            "sleep-tracking",
-            "xiaomi"
-          ],
-          "language": "TypeScript",
-          "url": "https://github.com/chiehmin/miband-pulse"
         }
       ],
       "projectProbe": "睡眠面膜"
@@ -2068,7 +2068,7 @@
       "projects": [
         {
           "name": "hasaneyldrm/exercises-dataset",
-          "stars": 24559,
+          "stars": 24572,
           "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step ins",
           "topics": [
             "dataset",
@@ -2087,7 +2087,7 @@
         },
         {
           "name": "Snouzy/workout-cool",
-          "stars": 8755,
+          "stars": 8757,
           "description": "🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exerci",
           "topics": [
             "coach",
@@ -2114,7 +2114,7 @@
         },
         {
           "name": "wger-project/wger",
-          "stars": 7441,
+          "stars": 7445,
           "description": "Self hosted FLOSS fitness/workout, nutrition and weight tracker",
           "topics": [
             "django",
@@ -2223,7 +2223,7 @@
       "projects": [
         {
           "name": "pascalorg/editor",
-          "stars": 26542,
+          "stars": 26649,
           "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
           "topics": [
             "3d",
@@ -2384,7 +2384,7 @@
         },
         {
           "name": "pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System",
-          "stars": 168,
+          "stars": 167,
           "description": "A full-stack freelance project built for one of my clients using NextJS 14 with its latest features (app router, server ",
           "topics": [
             "appointment-booking",
@@ -2519,7 +2519,7 @@
       "projects": [
         {
           "name": "Jakeschincariol/replica-skill",
-          "stars": 12677,
+          "stars": 12731,
           "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users",
           "topics": [
             "agent",
@@ -2537,7 +2537,7 @@
         },
         {
           "name": "weijunext/indie-hacker-tools",
-          "stars": 7995,
+          "stars": 7999,
           "description": "收录独立开发者出海技术栈和工具",
           "topics": [],
           "language": "",
@@ -2545,7 +2545,7 @@
         },
         {
           "name": "mayeaux/nodetube",
-          "stars": 2374,
+          "stars": 2373,
           "description": "Open-source YouTube alternative that offers video, audio and image uploads, livestreaming and built-in monetization",
           "topics": [
             "alternative",
@@ -2640,7 +2640,7 @@
       "projects": [
         {
           "name": "Oak-and-Sprout/sprout-track",
-          "stars": 420,
+          "stars": 421,
           "description": "A tracker to track baby diapers, feedings, naps, pumping, and other activities.",
           "topics": [
             "activity",
@@ -2837,7 +2837,7 @@
       "projects": [
         {
           "name": "MODSetter/SurfSense",
-          "stars": 17534,
+          "stars": 17543,
           "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join o",
           "topics": [
             "air-gapped",
@@ -2866,7 +2866,7 @@
         },
         {
           "name": "ankidroid/Anki-Android",
-          "stars": 12514,
+          "stars": 12523,
           "description": "AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention.",
           "topics": [
             "android",
@@ -2883,7 +2883,7 @@
         },
         {
           "name": "mengxi-ream/read-frog",
-          "stars": 10760,
+          "stars": 10770,
           "description": "🐸 Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative | 🐸 陪读蛙 - 开源 AI 语言学习与闪",
           "topics": [
             "anki",
@@ -2977,7 +2977,7 @@
       "projects": [
         {
           "name": "DuarteSantos8/openGym",
-          "stars": 27164,
+          "stars": 27257,
           "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines,",
           "topics": [
             "apple-watch",
@@ -3006,7 +3006,7 @@
         },
         {
           "name": "hasaneyldrm/exercises-dataset",
-          "stars": 24559,
+          "stars": 24572,
           "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step ins",
           "topics": [
             "dataset",
@@ -3025,7 +3025,7 @@
         },
         {
           "name": "Snouzy/workout-cool",
-          "stars": 8755,
+          "stars": 8757,
           "description": "🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exerci",
           "topics": [
             "coach",
@@ -3109,7 +3109,7 @@
       "projects": [
         {
           "name": "tastyigniter/TastyIgniter",
-          "stars": 3940,
+          "stars": 3941,
           "description": ":fire: Powerful, yet easy to use, open-source online ordering, table reservation and management system for restaurants",
           "topics": [
             "food-ordering",
@@ -3131,7 +3131,7 @@
         },
         {
           "name": "enatega/food-delivery-multivendor",
-          "stars": 1449,
+          "stars": 1451,
           "description": "Enatega is a fully customizable and scalable delivery management system that supports multiple business models and servi",
           "topics": [
             "delivery-application",
@@ -3159,7 +3159,7 @@
         },
         {
           "name": "enatega/food-delivery-singlevendor",
-          "stars": 687,
+          "stars": 688,
           "description": "A fully functional and white label food delivery solution. Capable of building your own food delivery application! Inclu",
           "topics": [
             "enatega",
@@ -3283,7 +3283,7 @@
         },
         {
           "name": "dicktracey909/awesome-construction-calculators",
-          "stars": 20,
+          "stars": 21,
           "description": "A curated list of free construction, landscaping, and home improvement calculators. Estimate materials, quantities, and ",
           "topics": [
             "awesome",
@@ -3365,7 +3365,7 @@
       "projects": [
         {
           "name": "hasaneyldrm/exercises-dataset",
-          "stars": 24559,
+          "stars": 24572,
           "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step ins",
           "topics": [
             "dataset",
@@ -3384,7 +3384,7 @@
         },
         {
           "name": "Snouzy/workout-cool",
-          "stars": 8755,
+          "stars": 8757,
           "description": "🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exerci",
           "topics": [
             "coach",
@@ -3411,7 +3411,7 @@
         },
         {
           "name": "wger-project/wger",
-          "stars": 7441,
+          "stars": 7445,
           "description": "Self hosted FLOSS fitness/workout, nutrition and weight tracker",
           "topics": [
             "django",
@@ -3504,6 +3504,25 @@
           "url": "https://github.com/DanielJamesTronca/SleepChartKit"
         },
         {
+          "name": "chiehmin/miband-pulse",
+          "stars": 170,
+          "description": "Open-source Mi Band HRV, Recovery, Strain & Sleep analytics — Android & iOS Mobile App",
+          "topics": [
+            "android",
+            "docker",
+            "hrv",
+            "ios",
+            "mi-band",
+            "pwa",
+            "recovery",
+            "self-hosted",
+            "sleep-tracking",
+            "xiaomi"
+          ],
+          "language": "TypeScript",
+          "url": "https://github.com/chiehmin/miband-pulse"
+        },
+        {
           "name": "satayutata/geniemax-core",
           "stars": 160,
           "description": "Free, open, MIT health-analytics engine — recovery, sleep, HRV, strain, calories — no subscription. Currently reads WHOO",
@@ -3521,25 +3540,6 @@
           ],
           "language": "Swift",
           "url": "https://github.com/satayutata/geniemax-core"
-        },
-        {
-          "name": "chiehmin/miband-pulse",
-          "stars": 155,
-          "description": "Open-source Mi Band HRV, Recovery, Strain & Sleep analytics — Android & iOS Mobile App",
-          "topics": [
-            "android",
-            "docker",
-            "hrv",
-            "ios",
-            "mi-band",
-            "pwa",
-            "recovery",
-            "self-hosted",
-            "sleep-tracking",
-            "xiaomi"
-          ],
-          "language": "TypeScript",
-          "url": "https://github.com/chiehmin/miband-pulse"
         }
       ],
       "projectProbe": "成年人"
@@ -3604,7 +3604,7 @@
       "projects": [
         {
           "name": "liketrek/TREK",
-          "stars": 16474,
+          "stars": 16503,
           "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offli",
           "topics": [
             "budget-tracker",
@@ -3632,7 +3632,7 @@
         },
         {
           "name": "JourniOne-ai/JourniOne-Planning-Skills",
-          "stars": 1214,
+          "stars": 1215,
           "description": "JourniOne 旅行规划 Skill：从灵感与逐日路线，到带地图、可分享的 Travel Journal，按需衔接酒店与航班。",
           "topics": [
             "agent-skills",
@@ -3770,7 +3770,7 @@
         },
         {
           "name": "NathanP278/openCalory",
-          "stars": 300,
+          "stars": 302,
           "description": "Free, offline-first calorie & macro PWA with a 130k+ food catalog, adaptive TDEE, BYOK AI scanning, and self-hostable sy",
           "topics": [
             "calorie-tracker",
@@ -3844,7 +3844,7 @@
       "projects": [
         {
           "name": "jangviktor-web/nihaixia",
-          "stars": 4599,
+          "stars": 4606,
           "description": "倪海厦视角的中医Agent Skill，基于倪海厦教学资料开发，蒸馏倪师伤寒论、金匮要略、黄帝内经、神农本草经、针灸篇等，人纪/医案/经方思维，六经辨证，八纲辨证，天机道，天纪，紫微斗数，易经，阴阳，八卦，五行，风水，地纪等，总结8个诊断公",
           "topics": [
             "acupuncture",
@@ -3885,7 +3885,7 @@
         },
         {
           "name": "jangviktor-web/nihaixia-app",
-          "stars": 353,
+          "stars": 355,
           "description": "倪海厦汉唐中医 AI 辅助诊断安卓苹果客户端 · AI 讲义问答·六经辨证智能问诊、伤寒论 394 条、金匮 433 篇、322 首经方、465 味本草、408 穴位、1257 例倪师医案、本草讲稿 335 篇、针灸讲稿 72 篇｜可选「问",
           "topics": [
             "ai",
@@ -3964,7 +3964,7 @@
       "projects": [
         {
           "name": "dentalpin/dentalpin",
-          "stars": 163,
+          "stars": 167,
           "description": "The open source agentic dental software. Built for AI.",
           "topics": [
             "agentic-ai",
@@ -3993,7 +3993,7 @@
         },
         {
           "name": "alexcorvi/apexo",
-          "stars": 136,
+          "stars": 137,
           "description": "A web/desktop application to manage your dental clinic practice.",
           "topics": [
             "clinic",
@@ -4117,7 +4117,7 @@
       "projects": [
         {
           "name": "widle-ai/Grocery-App",
-          "stars": 1147,
+          "stars": 1146,
           "description": "Flutter Grocery Shopping App (Mobile App, Web App)",
           "topics": [
             "dart",
@@ -4251,7 +4251,7 @@
         },
         {
           "name": "dicktracey909/awesome-construction-calculators",
-          "stars": 20,
+          "stars": 21,
           "description": "A curated list of free construction, landscaping, and home improvement calculators. Estimate materials, quantities, and ",
           "topics": [
             "awesome",
